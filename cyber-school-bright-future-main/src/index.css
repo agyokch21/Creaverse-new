@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Professional Theme - Notion-inspired */
+    --background: 44 14% 99%;
+    --foreground: 24 6% 22%;
+
+    --card: 44 14% 99%;
+    --card-foreground: 24 6% 22%;
+
+    --popover: 44 14% 99%;
+    --popover-foreground: 24 6% 22%;
+
+    /* Primary - Warm Dark */
+    --primary: 24 6% 22%;
+    --primary-foreground: 44 14% 99%;
+    --primary-glow: 24 6% 35%;
+
+    /* Secondary - Dark Teal */
+    --secondary: 175 87% 27%;
+    --secondary-foreground: 44 14% 99%;
+
+    /* Accent - Coral */
+    --accent: 358 100% 70%;
+    --accent-foreground: 44 14% 99%;
+
+    /* Warm Gray tones */
+    --warm-gray: 40 17% 91%;
+    --warm-gray-dark: 24 6% 55%;
+
+    /* Additional warm colors */
+    --neural-gray: 24 6% 55%;
+    --neural-light: 40 17% 95%;
+
+    /* Soft accent variant */
+    --quantum-orange: 358 100% 70%;
+    --quantum-orange-light: 358 100% 85%;
+
+    --muted: 40 17% 91%;
+    --muted-foreground: 24 6% 55%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 44 14% 99%;
+
+    --border: 40 17% 91%;
+    --input: 40 17% 91%;
+    --ring: 24 6% 22%;
+
+    --radius: 0.75rem;
+
+    /* Warm gradients */
+    --gradient-cyber: linear-gradient(135deg, hsl(24 6% 22%), hsl(175 87% 27%));
+    --gradient-neural: linear-gradient(135deg, hsl(44 14% 99%), hsl(40 17% 91%));
+    --gradient-quantum: linear-gradient(135deg, hsl(175 87% 27%), hsl(358 100% 70%));
+
+    /* Soft shadows */
+    --shadow-cyber: 0 25px 50px -12px hsl(24 6% 22% / 0.15);
+    --shadow-purple: 0 25px 50px -12px hsl(358 100% 70% / 0.2);
+    --glow-cyber: 0 0 50px hsl(175 87% 27% / 0.2);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 191 94% 42%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 210 20% 94%;
+    --sidebar-accent-foreground: 240 10% 3.9%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 191 94% 42%;
+  }
+
+  .dark {
+    /* Warm Professional Theme - Dark Mode */
+    --background: 24 6% 12%;
+    --foreground: 44 14% 95%;
+
+    --card: 24 6% 15%;
+    --card-foreground: 44 14% 95%;
+
+    --popover: 24 6% 15%;
+    --popover-foreground: 44 14% 95%;
+
+    /* Enhanced contrast for dark mode */
+    --primary: 44 14% 95%;
+    --primary-foreground: 24 6% 12%;
+    --primary-glow: 44 14% 85%;
+
+    --secondary: 175 87% 35%;
+    --secondary-foreground: 44 14% 95%;
+
+    --accent: 358 100% 75%;
+    --accent-foreground: 24 6% 12%;
+
+    --warm-gray: 24 6% 20%;
+    --warm-gray-dark: 44 14% 65%;
+
+    --neural-gray: 44 14% 65%;
+    --neural-light: 24 6% 20%;
+
+    --quantum-orange: 358 100% 75%;
+    --quantum-orange-light: 358 100% 85%;
+
+    --muted: 24 6% 20%;
+    --muted-foreground: 44 14% 65%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 44 14% 95%;
+
+    --border: 24 6% 20%;
+    --input: 24 6% 20%;
+    --ring: 44 14% 95%;
+
+    /* Enhanced dark mode gradients */
+    --gradient-cyber: linear-gradient(135deg, hsl(44 14% 95%), hsl(175 87% 35%));
+    --gradient-neural: linear-gradient(135deg, hsl(24 6% 12%), hsl(24 6% 20%));
+    --gradient-quantum: linear-gradient(135deg, hsl(175 87% 35%), hsl(358 100% 75%));
+
+    /* Enhanced dark mode shadows */
+    --shadow-cyber: 0 25px 50px -12px hsl(44 14% 95% / 0.2);
+    --shadow-purple: 0 25px 50px -12px hsl(358 100% 75% / 0.25);
+    --glow-cyber: 0 0 60px hsl(175 87% 35% / 0.3);
+
+    --sidebar-background: 240 43% 11%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 191 94% 55%;
+    --sidebar-primary-foreground: 240 100% 3%;
+    --sidebar-accent: 240 10% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 240 10% 15%;
+    --sidebar-ring: 191 94% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
